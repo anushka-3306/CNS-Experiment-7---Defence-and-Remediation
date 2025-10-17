@@ -1,0 +1,5 @@
+File: /var/www/html/dvwa/vulnerabilities/sqli/source/low.php      
+
+Patch: replaced string-concatenated queries with mysqli prepared statements
+
+Test: Repeat ' OR '1'='1 payload; page no longer returns unintended rows;
